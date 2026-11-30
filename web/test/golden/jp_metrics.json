@@ -3,72 +3,72 @@
   "cases": [
    {
     "noPrev": {
-     "ac": 8,
+     "ac": 6,
      "carryover": 0,
-     "consecutive": 0,
-     "endSum": 25,
-     "even": 1,
-     "high": 3,
-     "low": 3,
-     "maxRun": 1,
+     "consecutive": 2,
+     "endSum": 19,
+     "even": 5,
+     "high": 6,
+     "low": 0,
+     "maxRun": 3,
      "mult3": 3,
      "numbers": [
-      5,
-      13,
-      15,
-      23,
-      27,
-      42
+      24,
+      32,
+      33,
+      34,
+      36,
+      40
      ],
-     "odd": 5,
+     "odd": 1,
      "sameEnding": 2,
-     "spread": 37,
-     "summary": "합계 125 · 홀짝 5:1 · 고저 3:3 · AC 8 · 끝수합 25 · 연속 0 · 구간 1-2-2-0-1 · 이월 0",
-     "total": 125,
+     "spread": 16,
+     "summary": "합계 199 · 홀짝 1:5 · 고저 0:6 · AC 6 · 끝수합 19 · 연속 2 · 구간 0-0-1-4-1 · 이월 0",
+     "total": 199,
      "zones": [
-      1,
-      2,
-      2,
       0,
+      0,
+      1,
+      4,
       1
      ]
     },
     "numbers": [
-     5,
-     13,
-     15,
-     23,
-     27,
-     42
+     24,
+     32,
+     33,
+     34,
+     36,
+     40
     ],
     "withPrev": {
-     "ac": 8,
+     "ac": 6,
      "carryover": 6,
-     "consecutive": 0,
-     "endSum": 25,
-     "even": 1,
-     "high": 3,
-     "low": 3,
-     "maxRun": 1,
+     "consecutive": 2,
+     "endSum": 19,
+     "even": 5,
+     "high": 6,
+     "low": 0,
+     "maxRun": 3,
      "mult3": 3,
      "numbers": [
-      5,
-      13,
-      15,
-      23,
-      27,
-      42
+      24,
+      32,
+      33,
+      34,
+      36,
+      40
      ],
-     "odd": 5,
+     "odd": 1,
      "sameEnding": 2,
-     "spread": 37,
-     "summary": "합계 125 · 홀짝 5:1 · 고저 3:3 · AC 8 · 끝수합 25 · 연속 0 · 구간 1-2-2-0-1 · 이월 6",
-     "total": 125,
+     "spread": 16,
+     "summary": "합계 199 · 홀짝 1:5 · 고저 0:6 · AC 6 · 끝수합 19 · 연속 2 · 구간 0-0-1-4-1 · 이월 6",
+     "total": 199,
      "zones": [
-      1,
-      2,
-      2,
       0,
+      0,
+      1,
+      4,
       1
      ]
     }
@@ -115,7 +115,7 @@
     ],
     "withPrev": {
      "ac": 8,
-     "carryover": 2,
+     "carryover": 0,
      "consecutive": 0,
      "endSum": 20,
      "even": 4,
@@ -134,7 +134,7 @@
      "odd": 2,
      "sameEnding": 2,
      "spread": 28,
-     "summary": "합계 90 · 홀짝 2:4 · 고저 4:2 · AC 8 · 끝수합 20 · 연속 0 · 구간 2-2-1-1-0 · 이월 2",
+     "summary": "합계 90 · 홀짝 2:4 · 고저 4:2 · AC 8 · 끝수합 20 · 연속 0 · 구간 2-2-1-1-0 · 이월 0",
      "total": 90,
      "zones": [
       2,
@@ -187,7 +187,7 @@
     ],
     "withPrev": {
      "ac": 0,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 5,
      "endSum": 21,
      "even": 3,
@@ -206,7 +206,7 @@
      "odd": 3,
      "sameEnding": 1,
      "spread": 5,
-     "summary": "합계 21 · 홀짝 3:3 · 고저 6:0 · AC 0 · 끝수합 21 · 연속 5 · 구간 6-0-0-0-0 · 이월 1",
+     "summary": "합계 21 · 홀짝 3:3 · 고저 6:0 · AC 0 · 끝수합 21 · 연속 5 · 구간 6-0-0-0-0 · 이월 0",
      "total": 21,
      "zones": [
       6,
@@ -331,7 +331,7 @@
     ],
     "withPrev": {
      "ac": 0,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 0,
      "endSum": 26,
      "even": 0,
@@ -350,7 +350,7 @@
      "odd": 6,
      "sameEnding": 2,
      "spread": 10,
-     "summary": "합계 36 · 홀짝 6:0 · 고저 6:0 · AC 0 · 끝수합 26 · 연속 0 · 구간 5-1-0-0-0 · 이월 1",
+     "summary": "합계 36 · 홀짝 6:0 · 고저 6:0 · AC 0 · 끝수합 26 · 연속 0 · 구간 5-1-0-0-0 · 이월 0",
      "total": 36,
      "zones": [
       5,
@@ -475,7 +475,7 @@
     ],
     "withPrev": {
      "ac": 6,
-     "carryover": 2,
+     "carryover": 0,
      "consecutive": 3,
      "endSum": 16,
      "even": 2,
@@ -494,7 +494,7 @@
      "odd": 4,
      "sameEnding": 3,
      "spread": 22,
-     "summary": "합계 46 · 홀짝 4:2 · 고저 5:1 · AC 6 · 끝수합 16 · 연속 3 · 구간 4-1-1-0-0 · 이월 2",
+     "summary": "합계 46 · 홀짝 4:2 · 고저 5:1 · AC 6 · 끝수합 16 · 연속 3 · 구간 4-1-1-0-0 · 이월 0",
      "total": 46,
      "zones": [
       4,
@@ -619,7 +619,7 @@
     ],
     "withPrev": {
      "ac": 0,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 0,
      "endSum": 27,
      "even": 3,
@@ -638,7 +638,7 @@
      "odd": 3,
      "sameEnding": 1,
      "spread": 35,
-     "summary": "합계 147 · 홀짝 3:3 · 고저 3:3 · AC 0 · 끝수합 27 · 연속 0 · 구간 1-1-2-1-1 · 이월 1",
+     "summary": "합계 147 · 홀짝 3:3 · 고저 3:3 · AC 0 · 끝수합 27 · 연속 0 · 구간 1-1-2-1-1 · 이월 0",
      "total": 147,
      "zones": [
       1,
@@ -691,7 +691,7 @@
     ],
     "withPrev": {
      "ac": 2,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 4,
      "endSum": 12,
      "even": 2,
@@ -710,7 +710,7 @@
      "odd": 4,
      "sameEnding": 2,
      "spread": 42,
-     "summary": "합계 132 · 홀짝 4:2 · 고저 3:3 · AC 2 · 끝수합 12 · 연속 4 · 구간 3-0-0-0-3 · 이월 1",
+     "summary": "합계 132 · 홀짝 4:2 · 고저 3:3 · AC 2 · 끝수합 12 · 연속 4 · 구간 3-0-0-0-3 · 이월 0",
      "total": 132,
      "zones": [
       3,
@@ -763,7 +763,7 @@
     ],
     "withPrev": {
      "ac": 8,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 1,
      "endSum": 35,
      "even": 3,
@@ -782,7 +782,7 @@
      "odd": 3,
      "sameEnding": 2,
      "spread": 35,
-     "summary": "합계 135 · 홀짝 3:3 · 고저 4:2 · AC 8 · 끝수합 35 · 연속 1 · 구간 1-3-0-1-1 · 이월 1",
+     "summary": "합계 135 · 홀짝 3:3 · 고저 4:2 · AC 8 · 끝수합 35 · 연속 1 · 구간 1-3-0-1-1 · 이월 0",
      "total": 135,
      "zones": [
       1,
@@ -812,12 +812,12 @@
   "maxAc": 10,
   "maxSum": 243,
   "previous": [
-   5,
-   13,
-   15,
-   23,
-   27,
-   42
+   24,
+   32,
+   33,
+   34,
+   36,
+   40
   ],
   "twins": [
    11,
