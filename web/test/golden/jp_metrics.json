@@ -1706,67 +1706,67 @@
   "cases": [
    {
     "noPrev": {
-     "ac": 6,
+     "ac": 5,
      "carryover": 0,
      "consecutive": 1,
-     "endSum": 8,
+     "endSum": 14,
      "even": 3,
-     "high": 2,
-     "low": 3,
+     "high": 3,
+     "low": 2,
      "maxRun": 2,
      "mult3": 1,
      "numbers": [
-      2,
-      10,
-      11,
+      13,
+      14,
+      22,
       24,
       31
      ],
      "odd": 2,
      "sameEnding": 2,
-     "spread": 29,
-     "summary": "합계 78 · 홀짝 2:3 · 고저 3:2 · AC 6 · 끝수합 8 · 연속 1 · 구간 1-2-1-1 · 이월 0",
-     "total": 78,
+     "spread": 18,
+     "summary": "합계 104 · 홀짝 2:3 · 고저 2:3 · AC 5 · 끝수합 14 · 연속 1 · 구간 0-2-2-1 · 이월 0",
+     "total": 104,
      "zones": [
-      1,
+      0,
       2,
-      1,
+      2,
       1
      ]
     },
     "numbers": [
-     2,
-     10,
-     11,
+     13,
+     14,
+     22,
      24,
      31
     ],
     "withPrev": {
-     "ac": 6,
+     "ac": 5,
      "carryover": 5,
      "consecutive": 1,
-     "endSum": 8,
+     "endSum": 14,
      "even": 3,
-     "high": 2,
-     "low": 3,
+     "high": 3,
+     "low": 2,
      "maxRun": 2,
      "mult3": 1,
      "numbers": [
-      2,
-      10,
-      11,
+      13,
+      14,
+      22,
       24,
       31
      ],
      "odd": 2,
      "sameEnding": 2,
-     "spread": 29,
-     "summary": "합계 78 · 홀짝 2:3 · 고저 3:2 · AC 6 · 끝수합 8 · 연속 1 · 구간 1-2-1-1 · 이월 5",
-     "total": 78,
+     "spread": 18,
+     "summary": "합계 104 · 홀짝 2:3 · 고저 2:3 · AC 5 · 끝수합 14 · 연속 1 · 구간 0-2-2-1 · 이월 5",
+     "total": 104,
      "zones": [
-      1,
+      0,
       2,
-      1,
+      2,
       1
      ]
     }
@@ -1877,7 +1877,7 @@
     ],
     "withPrev": {
      "ac": 0,
-     "carryover": 1,
+     "carryover": 0,
      "consecutive": 4,
      "endSum": 15,
      "even": 2,
@@ -1895,7 +1895,7 @@
      "odd": 3,
      "sameEnding": 1,
      "spread": 4,
-     "summary": "합계 15 · 홀짝 3:2 · 고저 5:0 · AC 0 · 끝수합 15 · 연속 4 · 구간 5-0-0-0 · 이월 1",
+     "summary": "합계 15 · 홀짝 3:2 · 고저 5:0 · AC 0 · 끝수합 15 · 연속 4 · 구간 5-0-0-0 · 이월 0",
      "total": 15,
      "zones": [
       5,
@@ -2078,7 +2078,7 @@
     ],
     "withPrev": {
      "ac": 0,
-     "carryover": 2,
+     "carryover": 0,
      "consecutive": 0,
      "endSum": 20,
      "even": 5,
@@ -2096,7 +2096,7 @@
      "odd": 0,
      "sameEnding": 1,
      "spread": 8,
-     "summary": "합계 30 · 홀짝 0:5 · 고저 5:0 · AC 0 · 끝수합 20 · 연속 0 · 구간 4-1-0-0 · 이월 2",
+     "summary": "합계 30 · 홀짝 0:5 · 고저 5:0 · AC 0 · 끝수합 20 · 연속 0 · 구간 4-1-0-0 · 이월 0",
      "total": 30,
      "zones": [
       4,
@@ -2279,7 +2279,7 @@
     ],
     "withPrev": {
      "ac": 3,
-     "carryover": 0,
+     "carryover": 1,
      "consecutive": 0,
      "endSum": 21,
      "even": 2,
@@ -2297,7 +2297,7 @@
      "odd": 3,
      "sameEnding": 2,
      "spread": 27,
-     "summary": "합계 71 · 홀짝 3:2 · 고저 3:2 · AC 3 · 끝수합 21 · 연속 0 · 구간 2-1-2-0 · 이월 0",
+     "summary": "합계 71 · 홀짝 3:2 · 고저 3:2 · AC 3 · 끝수합 21 · 연속 0 · 구간 2-1-2-0 · 이월 1",
      "total": 71,
      "zones": [
       2,
@@ -2346,7 +2346,7 @@
     ],
     "withPrev": {
      "ac": 2,
-     "carryover": 2,
+     "carryover": 1,
      "consecutive": 3,
      "endSum": 7,
      "even": 2,
@@ -2364,7 +2364,7 @@
      "odd": 3,
      "sameEnding": 2,
      "spread": 30,
-     "summary": "합계 67 · 홀짝 3:2 · 고저 3:2 · AC 2 · 끝수합 7 · 연속 3 · 구간 3-0-0-2 · 이월 2",
+     "summary": "합계 67 · 홀짝 3:2 · 고저 3:2 · AC 2 · 끝수합 7 · 연속 3 · 구간 3-0-0-2 · 이월 1",
      "total": 67,
      "zones": [
       3,
@@ -2413,7 +2413,7 @@
     ],
     "withPrev": {
      "ac": 3,
-     "carryover": 2,
+     "carryover": 0,
      "consecutive": 2,
      "endSum": 18,
      "even": 3,
@@ -2431,7 +2431,7 @@
      "odd": 2,
      "sameEnding": 2,
      "spread": 19,
-     "summary": "합계 98 · 홀짝 2:3 · 고저 2:3 · AC 3 · 끝수합 18 · 연속 2 · 구간 0-2-3-0 · 이월 2",
+     "summary": "합계 98 · 홀짝 2:3 · 고저 2:3 · AC 3 · 끝수합 18 · 연속 2 · 구간 0-2-3-0 · 이월 0",
      "total": 98,
      "zones": [
       0,
@@ -2459,9 +2459,9 @@
   "maxAc": 6,
   "maxSum": 145,
   "previous": [
-   2,
-   10,
-   11,
+   13,
+   14,
+   22,
    24,
    31
   ],
