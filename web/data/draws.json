@@ -20098,5 +20098,53 @@
    }
   ],
   "total_sales": 59335073340
+ },
+ {
+  "no": 1253,
+  "numbers": [
+   6,
+   12,
+   16,
+   20,
+   32,
+   41
+  ],
+  "bonus": 18,
+  "draw_date": "2026-12-05",
+  "first_winners": 16,
+  "first_prize": 1681434985,
+  "prizes": [
+   {
+    "rank": 1,
+    "winners": 16,
+    "amount": 1681434985,
+    "total": 26902959760
+   },
+   {
+    "rank": 2,
+    "winners": 89,
+    "amount": 50380075,
+    "total": 4483826675
+   },
+   {
+    "rank": 3,
+    "winners": 3799,
+    "amount": 1180265,
+    "total": 4483826735
+   },
+   {
+    "rank": 4,
+    "winners": 167446,
+    "amount": 50000,
+    "total": 8372300000
+   },
+   {
+    "rank": 5,
+    "winners": 2664568,
+    "amount": 5000,
+    "total": 13322840000
+   }
+  ],
+  "total_sales": 57565753170
  }
 ]
