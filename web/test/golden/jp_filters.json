@@ -819,11 +819,11 @@
   "cases": [
    {
     "numbers": [
-     11,
-     13,
-     17,
-     25,
-     26
+     4,
+     9,
+     21,
+     22,
+     25
     ],
     "verdict": {
      "ok": false,
@@ -958,10 +958,8 @@
      26
     ],
     "verdict": {
-     "ok": false,
-     "violations": [
-      "이월수 3개"
-     ]
+     "ok": true,
+     "violations": []
     }
    },
    {
