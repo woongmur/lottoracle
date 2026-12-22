@@ -817,11 +817,11 @@
   "cases": [
    {
     "numbers": [
-     4,
+     3,
+     8,
      9,
-     21,
-     22,
-     25
+     15,
+     22
     ],
     "verdict": {
      "ok": false,
@@ -995,18 +995,15 @@
    },
    {
     "numbers": [
+     26,
+     25,
      18,
-     17,
-     16,
-     5,
+     15,
      2
     ],
     "verdict": {
-     "ok": false,
-     "violations": [
-      "3연속수",
-      "연속쌍 2개"
-     ]
+     "ok": true,
+     "violations": []
     }
    }
   ],
